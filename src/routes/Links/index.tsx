@@ -27,29 +27,18 @@ function Links() {
             onClick={() => trackEvent('Second Brain', 'Second Brain')}
             href={t.link.secondBrain}
           >
-            Rescroll (AI Motion Graphics)
+            Rescroll (AI Video Editor)
           </Hyperlink>
         </H5>
                <H5 alignCenter={true}>
           <Hyperlink
             isUnderline={true}
-            onClick={() => trackEvent('devin', 'devin')}
-            href={t.link.devin}
+            onClick={() => trackEvent('yoast', 'yoast')}
+            href={t.link.yoast}
           >
-            Devin
+            Yoast (WIZZDOM15 for 15% off)
           </Hyperlink>
         </H5>
-
-       <H5 alignCenter={true}>
-          <Hyperlink
-            isUnderline={true}
-            onClick={() => trackEvent('plusai', 'plusai')}
-            href={t.link.plusai}
-          >
-            Plusai
-          </Hyperlink>
-        </H5>
-
 
       
      

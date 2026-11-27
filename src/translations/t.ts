@@ -147,6 +147,7 @@ export const t = {
     skywork: 'https://skywork.ai/p/KD6C8c',
     mysiteai: 'https://www.producthunt.com/products/mysite-ai',
     limitless: 'https://limitless.1stcollab.com/tech_wizzdom_tt',
+    yoast: 'https://yoast.com/',
     decodo: 'https://visit.decodo.com/POZbdQ',
     enlead: 'https://enlead.co/',
     jamMcp: 'https://jam.dev/docs/debug-a-jam/mcp',
@@ -164,7 +165,7 @@ export const t = {
     krisp:
       'https://krisp.ai/?utm_source=instagram&utm_medium=influencer&utm_campaign=techwizzdom',
     secondBrain:
-      'https://www.thesecondbrain.io/?utm_source=website&utm_medium=personal&utm_campaign=links_page',
+      'https://www.rescroll.ai/?utm_source=website&utm_medium=personal&utm_campaign=links_page',
     devibe: 'https://devibe.network/',
     replit: 'https://replit.com/refer/techwizzdom',
     plaud: 'https://bit.ly/Plaudtech_wizzdom',
