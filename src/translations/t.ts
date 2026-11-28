@@ -162,6 +162,7 @@ export const t = {
       'https://granola.ai/?utm_source=Influencer&utm_medium=TikTok&utm_content=33',
     producthunt:
       'https://www.producthunt.com/products/second-brain-9?launch=second-brain-11',
+      bodypark: 'https://www.bodypark.fit/products/bodypark-atom?Package=Performance+Kit&Styling+Cap+Color=Green&utm_source=kol&utm_medium=launch&utm_campaign=tech_wizzdom_blackfriday&utm_content=bio',
     krisp:
       'https://krisp.ai/?utm_source=instagram&utm_medium=influencer&utm_campaign=techwizzdom',
     secondBrain:

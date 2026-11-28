@@ -40,6 +40,16 @@ function Links() {
           </Hyperlink>
         </H5>
 
+               <H5 alignCenter={true}>
+          <Hyperlink
+            isUnderline={true}
+            onClick={() => trackEvent('bodypark', 'bodypark')}
+            href={t.link.bodypark}
+          >
+            BodyPark ATOM (AI fitness coach)
+          </Hyperlink>
+        </H5>
+
       
      
 
