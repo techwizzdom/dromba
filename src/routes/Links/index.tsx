@@ -30,6 +30,18 @@ function Links() {
             Rescroll (AI Video Editor)
           </Hyperlink>
         </H5>
+
+              <H5 alignCenter={true}>
+          <Hyperlink
+            isUnderline={true}
+            onClick={() => trackEvent('inworld', 'inworld')}
+            href={t.link.inworld}
+          >
+            Inworld.ai
+          </Hyperlink>
+        </H5>
+
+
                <H5 alignCenter={true}>
           <Hyperlink
             isUnderline={true}
